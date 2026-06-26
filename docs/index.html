@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Meta AI Production Infrastructure</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #080808;
+      --panel: #121212;
+      --text: #f4f4f4;
+      --muted: #b8b8b8;
+      --line: #2a2a2a;
+      --accent: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #1b1b1b 0, var(--bg) 45%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main { max-width: 1040px; margin: 0 auto; padding: 56px 20px 80px; }
+    .top { display: flex; justify-content: space-between; gap: 16px; align-items: center; margin-bottom: 64px; }
+    .brand { font-weight: 700; letter-spacing: -0.02em; }
+    .toggle { display: flex; gap: 8px; background: var(--panel); border: 1px solid var(--line); padding: 6px; border-radius: 999px; }
+    button { border: 0; border-radius: 999px; padding: 8px 14px; cursor: pointer; background: transparent; color: var(--muted); font-weight: 650; }
+    button.active { background: var(--accent); color: #000; }
+    h1 { font-size: clamp(42px, 8vw, 84px); line-height: 0.95; letter-spacing: -0.07em; margin: 0 0 24px; }
+    h2 { font-size: clamp(26px, 4vw, 42px); line-height: 1.1; letter-spacing: -0.04em; margin-top: 56px; }
+    p { color: var(--muted); font-size: 18px; max-width: 820px; }
+    .lead { font-size: 22px; color: var(--text); }
+    .cta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+    a { color: var(--text); }
+    .btn { display: inline-flex; text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 12px 18px; background: var(--panel); }
+    .btn.primary { background: #fff; color: #000; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 24px; }
+    .card { background: rgba(255,255,255,0.045); border: 1px solid var(--line); border-radius: 20px; padding: 18px; }
+    .card strong { display: block; margin-bottom: 8px; color: #fff; }
+    code, pre { background: #0f0f0f; border: 1px solid var(--line); border-radius: 14px; }
+    pre { padding: 18px; overflow: auto; color: #f0f0f0; }
+    .lang { display: none; }
+    .lang.active { display: block; }
+    .footer { margin-top: 72px; border-top: 1px solid var(--line); padding-top: 24px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="top">
+      <div class="brand">Meta AI Production Infrastructure</div>
+      <div class="toggle" aria-label="Language toggle">
+        <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+        <button id="btn-zh" onclick="setLang('zh')">中文</button>
+      </div>
+    </div>
+
+    <section id="en" class="lang active">
+      <h1>Turn AI experiments into reusable production infrastructure.</h1>
+      <p class="lead">Most AI work stops at a one-time output. This method helps you extract the workflow, template, memory, checklist, proof gate, and operating structure behind the output.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://matrix.build">Explore Matrix</a>
+        <a class="btn" href="https://github.com/1229119561Weike/meta-ai-production-infrastructure">Read README</a>
+      </div>
+
+      <h2>The loop</h2>
+      <pre>Explore → Extract → Standardize → Package → Run → Verify → Improve</pre>
+      <p>A single output gets old quickly. A reusable workflow compounds. This is the shift from using AI to generate content to using AI to build production systems.</p>
+
+      <h2>What becomes an asset?</h2>
+      <div class="grid">
+        <div class="card"><strong>Workflow</strong>The repeatable sequence of work.</div>
+        <div class="card"><strong>Template</strong>The reusable input or output structure.</div>
+        <div class="card"><strong>Skill</strong>The reusable execution method.</div>
+        <div class="card"><strong>Memory</strong>The decision, lesson, or constraint that should survive.</div>
+        <div class="card"><strong>Checklist</strong>The quality and risk gate.</div>
+        <div class="card"><strong>Proof</strong>The evidence that work actually shipped.</div>
+      </div>
+
+      <h2>Why Matrix</h2>
+      <p>This method can be practiced manually, but it becomes stronger inside an AgentOS. Matrix organizes AI work into departments, skills, memory, tasks, assets, integrations, payments, dashboards, and proof gates. I am not the builder of Matrix; I am a power user who believes this architecture is where AI work is going.</p>
+    </section>
+
+    <section id="zh" class="lang">
+      <h1>把 AI 探索沉淀成可复用生产基础设施。</h1>
+      <p class="lead">大多数 AI 工作停在一次性产出。这套方法帮助你提炼产出背后的 workflow、template、memory、checklist、proof gate 和组织结构。</p>
+      <div class="cta">
+        <a class="btn primary" href="https://matrix.build">了解 Matrix</a>
+        <a class="btn" href="https://github.com/1229119561Weike/meta-ai-production-infrastructure">阅读 README</a>
+      </div>
+
+      <h2>资产化循环</h2>
+      <pre>探索 → 提炼 → 标准化 → 封装 → 运行 → 验证 → 改进</pre>
+      <p>一次产出很快会过期，但一个可复用 workflow 会复利。这是从“用 AI 生成内容”，转向“用 AI 沉淀生产系统”。</p>
+
+      <h2>什么会变成资产？</h2>
+      <div class="grid">
+        <div class="card"><strong>Workflow</strong>可重复执行的工作顺序。</div>
+        <div class="card"><strong>Template</strong>可复用的输入或输出结构。</div>
+        <div class="card"><strong>Skill</strong>可复用的执行方法。</div>
+        <div class="card"><strong>Memory</strong>应该留下来的判断、经验和约束。</div>
+        <div class="card"><strong>Checklist</strong>质量门槛和风险检查。</div>
+        <div class="card"><strong>Proof</strong>证明工作真的落地的证据。</div>
+      </div>
+
+      <h2>为什么是 Matrix</h2>
+      <p>这套方法可以手动实践，但在 AgentOS 里会强很多。Matrix 把 AI 工作组织成 departments、skills、memory、tasks、assets、integrations、payments、dashboards 和 proof gates。我不是 Matrix 的 builder，而是一个重度用户；正因为我真的用它做过短剧、Reddit 运营和 AI UGC 视频，我越来越相信这种架构会成为 AI 工作的下一层。</p>
+    </section>
+
+    <div class="footer">MIT · Matrix: <a href="https://matrix.build">https://matrix.build</a></div>
+  </main>
+  <script>
+    function setLang(lang) {
+      document.querySelectorAll('.lang').forEach(el => el.classList.remove('active'));
+      document.getElementById(lang).classList.add('active');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    }
+  </script>
+</body>
+</html>
